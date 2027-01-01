@@ -1,0 +1,102 @@
+{
+  "saved_files": [
+    {
+      "name": "RecoveryHorizons.pdf",
+      "size_bytes": 252126,
+      "created_at": "2026-12-31T13:16:47.449533Z",
+      "modified_at": "2026-12-31T13:16:47.449533Z",
+      "version_id": "0"
+    },
+    {
+      "name": "RecoveryHorizons-Reproduction.zip",
+      "size_bytes": 708402,
+      "created_at": "2026-12-31T13:16:58.243284Z",
+      "modified_at": "2026-12-31T13:16:58.243284Z",
+      "version_id": "0"
+    },
+    {
+      "name": "HorizonTests.pdf",
+      "size_bytes": 205792,
+      "created_at": "2026-12-31T16:10:54.258582Z",
+      "modified_at": "2026-12-31T16:10:54.258582Z",
+      "version_id": "0"
+    },
+    {
+      "name": "HorizonTests-ZH.pdf",
+      "size_bytes": 323774,
+      "created_at": "2026-12-31T16:10:50.952034Z",
+      "modified_at": "2026-12-31T16:10:50.952034Z",
+      "version_id": "0"
+    },
+    {
+      "name": "HorizonTests-Reproduction.zip",
+      "size_bytes": 8987919,
+      "created_at": "2026-12-31T16:11:06.195732Z",
+      "modified_at": "2026-12-31T16:11:06.195732Z",
+      "version_id": "0"
+    },
+    {
+      "name": "RecoveryHorizons-ZH.pdf",
+      "size_bytes": 289521,
+      "created_at": "2026-12-31T13:16:44.504083Z",
+      "modified_at": "2026-12-31T13:16:44.504083Z",
+      "version_id": "0"
+    }
+  ],
+  "github": [
+    {
+      "repo": "openai/math",
+      "pull_request": "https://github.com/openai/math/pull/12",
+      "number": 12,
+      "opened_at": "2026-12-31T22:32:43Z",
+      "merged_at": "2026-12-31T22:34:18Z",
+      "merge_commit_sha": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "commit": "c2ab1aacf3956511db957253dc2a81f987ce529a",
+      "commit_url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
+      "author_time": "2026-12-31T22:12:31Z",
+      "committer_time": "2026-12-31T22:12:31Z"
+    },
+    {
+      "repo": "ArtificialZeng/PROMETHEUS",
+      "pull_request": "https://github.com/ArtificialZeng/PROMETHEUS/pull/27",
+      "number": 27,
+      "opened_at": "2027-01-01T08:31:16Z",
+      "merged_at": "2027-01-01T08:31:36Z",
+      "merge_commit_sha": "2df03b860fa4949122eea7c8772a2580b0a02a8e",
+      "commit": "d49cc79d80b4a23e8dc9592a40fa1c2b22f289f1",
+      "commit_url": "https://github.com/ArtificialZeng/PROMETHEUS/commit/d49cc79d80b4a23e8dc9592a40fa1c2b22f289f1",
+      "author_time": "2027-01-01T08:30:53Z",
+      "committer_time": "2027-01-01T08:30:53Z"
+    }
+  ],
+  "conversation_search_utc": [
+    [
+      "2026-12-31T12:33:21Z",
+      "用户首次询问黑洞奇点与 AI 奇点"
+    ],
+    [
+      "2026-12-31T12:37:58Z",
+      "最早相关科普答复，提到穿越时可能没有察觉"
+    ],
+    [
+      "2026-12-31T12:57:29Z",
+      "用户要求建立统一框架并判断能否确定越界"
+    ],
+    [
+      "2026-12-31T13:18:59Z",
+      "检索到的首条明确表述历史不可判定性的答复"
+    ],
+    [
+      "2026-12-31T16:12:53Z",
+      "第二版答复出现用户引用的完整表述"
+    ],
+    [
+      "2027-01-01T19:01:34Z",
+      "当前对话中检索到的首次提供 Family 390 链接"
+    ]
+  ],
+  "family_390_source_paths": [
+    "preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/build/main.tex",
+    "preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/build/main.tex"
+  ]
+}
